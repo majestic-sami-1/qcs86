@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>QCS86 - The Leader in Online Learning</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script>
+            tailwind.config = {
+                theme: {
+                    extend: {
+                        keyframes: {
+                            'announcement-scroll': {
+                                '0%': { transform: 'translateX(0)' },
+                                '100%': { transform: 'translateX(-100%)' },
+                            },
+                        },
+                        animation: {
+                            'announcement-scroll': 'announcement-scroll 15s linear infinite',
+                        },
+                    },
+                },
+            };
+        </script>
+    </head>
+    <body class="m-0 box-border bg-white font-['Poppins',sans-serif] leading-[1.6] text-[#333]">
+        <header class="relative z-[100] bg-white shadow-[0_2px_8px_rgba(0,0,0,0.1)]">
+            <nav class="m-0 flex max-w-full items-center justify-between overflow-hidden whitespace-nowrap bg-[#2244b3] px-[10px] py-[15px]">
+                <div class="inline-block animate-announcement-scroll text-white hover:[animation-play-state:paused]">
+                    <span>Join our WhatsApp community for the latest updates and class reminders! </span>
+                    <span aria-hidden="true">Join our WhatsApp community for the latest updates and class reminders! &nbsp;&nbsp;&nbsp;&nbsp;</span>
+                    <span>
+                        <button class="cursor-pointer border-2 border-[#767676] [border-style:outset] bg-[#efefef] px-[6px] py-[2px] text-[13.333px] leading-[normal] text-black">join</button>
+                    </span>
+                </div>
+            </nav>
+            <nav class="mx-auto flex max-w-[1100px] items-center justify-between px-[10px] py-[15px]">
+                <div><span>📍</span>Islamabad, Pakistan</div>
+                <ul class="m-0 flex list-none gap-5 p-0">
+                    <li><a class="font-medium text-[#333] no-underline hover:text-[#1a73e8]">English&#9662;</a></li>
+                    <li><a href="about.html" class="font-medium text-[#333] no-underline hover:text-[#1a73e8]">𝕏     🐦      &#9990;</a></li>
+                </ul>
+            </nav>
+            <hr class="m-0">
+            <nav class="mx-auto flex max-w-[1100px] items-center justify-between px-[10px] py-[15px]">
+                <div class="flex h-8 w-5 flex-[0_0_30px] place-items-center rounded-[5px] bg-[#1a73e8] text-2xl"><span>📚</span><b>QCS86</b></div>
+                <ul class="m-0 flex list-none items-center gap-5 p-0">
+                    <li><a href="index.html" class="font-medium text-[#1a73e8] no-underline">Home</a></li>
+                    <li><a href="about.html" class="font-medium text-[#333] no-underline hover:text-[#1a73e8]">About</a></li>
+                    <li><a href="courses.html" class="font-medium text-[#333] no-underline hover:text-[#1a73e8]">Courses</a></li>
+                    <li><a href="blog.html" class="font-medium text-[#333] no-underline hover:text-[#1a73e8]">Blogs</a></li>
+                    <li><a href="contact.html" class="font-medium text-[#333] no-underline hover:text-[#1a73e8]">Contact</a></li>
+                    <li><a href="login.html" data-frontend-route="/login.html" class="rounded-lg bg-gradient-to-r from-blue-600 to-violet-600 px-4 py-2 font-semibold text-white no-underline">Login</a></li>
+                    <search-bar>
+                        <input type="text" placeholder="Search..." class="border-2 border-[#767676] [border-style:inset] bg-white px-[2px] py-[1px] text-[13.333px] leading-[normal] text-black">
+                        <button class="cursor-pointer border-2 border-[#767676] [border-style:outset] bg-[#efefef] px-[6px] py-[2px] text-[13.333px] leading-[normal] text-black">Search</button>
+                    </search-bar>
+                </ul>
+            </nav>
+        </header>
+        <div class="mx-auto my-10 max-w-[2200px] px-5">
+            <div class="mb-10 flex items-center gap-8 max-[700px]:flex-col-reverse">
+                <section class="flex-1 rounded-lg bg-white px-5 py-[60px] text-left">
+                    <div class="flex">
+                        <p class="mb-5 text-[16px] text-[rgb(31,159,210)]"><b> 🚀The Leader in online learning</b></p>
+                    </div>
+                    <h1 class="mb-[15px] text-[45px] font-bold text-[#111]">Start Learning <span class="text-[color:darkslateblue]">Live</span> from the Experts <span class="text-[color:darkslateblue]">FREE!</span></h1>
+                    <p class="mb-5 text-[18px] text-[#555]">Join live online classes with industry professionals, access recordings anytime, and connect in our student forums for real-time discussion and support. Experience interactive, flexible learning that helps you master every skill.</p>
+                    <a href="courses.html" class="inline-block cursor-pointer rounded-[10px] border-0 bg-[#1a73e8] px-6 py-[10px] text-white no-underline">Get Started</a>
+                    <a href="about.html" class="inline-block cursor-pointer rounded-[5px] bg-white px-6 py-[10px] text-[#1a73e8] no-underline">Learn more</a>
+                </section>
+                <img src="qcs.png" class="ml-auto block h-auto w-[80%] max-w-[500px] max-[700px]:w-[70%] max-[700px]:max-w-[320px]" alt="QCS86 online learning">
+            </div>
+
+            <h2 class="text-2xl font-bold">Why Choose QCS86?</h2>
+            <div class="mt-5 grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-px">
+                <div class="rounded-lg bg-[linear-gradient(135deg,#00c6ff,#345dff,#8a00ff)] p-[25px] text-white shadow-[0_2px_5px_rgba(0,0,0,0.08)]">
+                    <h3 class="mb-[10px] text-[1.17em] font-bold text-white">Free Live Classes</h3>
+                    <p>Join interactive live sessions at no cost and learn directly from your instructor in real time.</p>
+                </div>
+                <div class="rounded-lg bg-[linear-gradient(135deg,#00c6ff,#345dff,#8a00ff)] p-[25px] text-white shadow-[0_2px_5px_rgba(0,0,0,0.08)]">
+                    <h3 class="mb-[10px] text-[1.17em] font-bold text-white">Recorded Lectures</h3>
+                    <p>Access high-quality recorded lectures anytime and learn at your own pace, on any device.</p>
+                </div>
+                <div class="rounded-lg bg-[linear-gradient(135deg,#00c6ff,#345dff,#8a00ff)] p-[25px] text-white shadow-[0_2px_5px_rgba(0,0,0,0.08)]">
+                    <h3 class="mb-[10px] text-[1.17em] font-bold text-white">Experienced Instructors</h3>
+                    <p>Learn from industry professionals with years of real-world expertise.</p>
+                </div>
+                <div class="rounded-lg bg-[linear-gradient(135deg,#00c6ff,#345dff,#8a00ff)] p-[25px] text-white shadow-[0_2px_5px_rgba(0,0,0,0.08)]">
+                    <h3 class="mb-[10px] text-[1.17em] font-bold text-white">Lifetime Access</h3>
+                    <p>Register once and revisit your course materials forever — learn, revise, and grow at your own pace.</p>
+                </div>
+            </div>
+        </div>
+        <p class="mb-[10px] p-[10px] text-center text-[#3d5ba7]">Categories</p>
+        <p class="text-center text-[38px] font-bold">Explore Top Courses Categories</p>
+        <div id="home-categories" class="mx-[25px] my-5 grid grid-cols-[repeat(auto-fit,minmax(300px,1fr))] gap-4" aria-live="polite">
+            <p>Loading course categories...</p>
+        </div>
+        <div class="mx-auto my-10 max-w-[2200px] px-5">
+            <div class="mb-10 flex items-center gap-8 max-[700px]:flex-col-reverse">
+                <img src="qcs2.png" class="ml-auto block h-auto w-[80%] max-w-[500px] max-[700px]:w-[70%] max-[700px]:max-w-[320px]" alt="QCS86 online learning">
+                <section class="flex-1 rounded-lg bg-white px-5 py-[60px]">
+                    <div class="p-2.5 text-left">
+                        <div class="p-2.5 text-left">
+                            <h4 class="mb-[10px] text-base font-bold text-[#5d93e0]">Know About Us</h4>
+                            <h1 class="text-[2em] font-bold">Learn &amp; Grow Your Skills From <br><span class="bg-[linear-gradient(135deg,#00c6ff,#345dff,#8a00ff)] bg-clip-text font-bold text-transparent">QCS86</span></h1>
+                        </div>
+
+                        <div class="p-2.5 text-left">
+                            <div class="p-2.5 text-left">
+                                <h3 class="text-[1.17em] font-bold">Live Courses</h3>
+                                <p class="mb-[10px] text-[20px] text-[grey]">Learn live from experts!</p>
+                            </div>
+
+                            <div class="p-2.5 text-left">
+                                <h3 class="text-[1.17em] font-bold">Learn from Anywhere</h3>
+                                <p class="mb-[10px] text-[20px] text-[grey]">Online courses available even after classes in form of recorded lectures</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="about.html" class="inline-block cursor-pointer rounded-[10px] border-0 bg-[#1a73e8] px-6 py-[10px] text-white no-underline">More About us</a>
+                </section>
+            </div>
+        </div>
+
+        <footer class="mt-[60px] bg-[#1f2937] px-5 py-[25px] text-center text-white">
+            <div class="m-0 w-full overflow-auto">
+                <div class="float-left w-1/4">
+                    <h1 class="text-[42px] font-bold">QCS86</h1>
+                    <p class="text-center">𝕏     🐦      &#9990;</p>
+                    <br>
+                    <a href="contact.html" class="inline-block cursor-pointer rounded-[10px] border-0 bg-[#1a73e8] px-6 py-[10px] text-white no-underline">Contact With Us</a>
+                </div>
+
+                <div class="float-left w-1/4">
+                    <ul class="m-0 list-none p-0">
+                        <li class="p-[10px] text-left"><b>Top Categories</b></li>
+                        <li class="p-[10px] text-left">Web Development</li>
+                        <li class="p-[10px] text-left">App Development</li>
+                        <li class="p-[10px] text-left">Cyber Security</li>
+                    </ul>
+                </div>
+
+                <div class="float-left w-1/4">
+                    <ul class="m-0 list-none p-0">
+                        <li class="p-[10px] text-left"><b>Useful links</b></li>
+                        <li class="p-[10px] text-left">Courses</li>
+                        <li class="p-[10px] text-left">About QCS86</li>
+                        <li class="p-[10px] text-left">Blog</li>
+                    </ul>
+                </div>
+
+                <div class="float-left w-1/4">
+                    <ul class="m-0 list-none p-0">
+                        <li class="p-[10px] text-left"><b>Contact</b></li>
+                        <li class="p-[10px] text-left">Email: info@qcs86.com</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="m-0">
+            <p class="mb-[10px] p-[10px] text-center text-[#3d5ba7]"> 2026 QCS86. All Rights Reserved. | Islamabad, Pakistan</p>
+        </footer>
+        <script src="js/course-data.js"></script>
+        <script>
+            document.querySelectorAll('[data-frontend-route]').forEach((link) => {
+                link.href = CourseApi.frontendUrl(link.dataset.frontendRoute);
+            });
+            (async () => {
+                const container = document.getElementById('home-categories');
+                const icons = ['🌐', '📚', '🔒', '🎓', '💡'];
+                try {
+                    const courses = await CourseApi.request('/courses');
+                    const counts = courses.reduce((result, course) => {
+                        result[course.category] = (result[course.category] || 0) + 1;
+                        return result;
+                    }, {});
+                    const categories = Object.entries(counts);
+                    container.replaceChildren();
+                    if (!categories.length) {
+                        container.textContent = 'New courses are coming soon.';
+                        return;
+                    }
+                    categories.forEach(([category, count], index) => {
+                        const card = document.createElement('a');
+                        card.href = `courses.html?category=${encodeURIComponent(category)}`;
+                        card.className = 'flex items-center gap-[18px] rounded-[18px] bg-white p-5 text-[#17243a] no-underline shadow-[0_2px_12px_rgba(0,0,0,0.08)] hover:bg-[rgb(18,6,59)] hover:text-white';
+                        card.innerHTML = `<span class="grid h-16 w-16 flex-[0_0_64px] place-items-center rounded-[13px] bg-[#1a73e8] text-[32px]">${icons[index % icons.length]}</span><div><h3 class="text-[1.17em] font-bold">${CourseApi.escape(category)}</h3><p class="mt-2 text-[14px]">${count} ${count === 1 ? 'course' : 'courses'}</p></div>`;
+                        container.append(card);
+                    });
+                } catch (error) {
+                    container.textContent = `Unable to load course categories: ${error.message}`;
+                }
+            })();
+        </script>
+    </body>
+</html>

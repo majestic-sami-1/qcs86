@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogs - QCS86</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    keyframes: {
+                        'announcement-scroll': {
+                            '0%': { transform: 'translateX(0)' },
+                            '100%': { transform: 'translateX(-100%)' },
+                        },
+                    },
+                    animation: {
+                        'announcement-scroll': 'announcement-scroll 15s linear infinite',
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+<body class="m-0 box-border bg-white font-['Poppins',sans-serif] leading-[1.6] text-[#333]">
+    <header class="relative z-[100] bg-white shadow-[0_2px_8px_rgba(0,0,0,0.1)]">
+        <nav class="m-0 flex max-w-full items-center justify-between overflow-hidden whitespace-nowrap bg-[#2244b3] px-[10px] py-[15px]">
+            <div class="inline-block animate-announcement-scroll text-white hover:[animation-play-state:paused]">
+                <span>Join our WhatsApp community for the latest updates and class reminders! </span>
+                <span aria-hidden="true">Join our WhatsApp community for the latest updates and class reminders! &nbsp;&nbsp;&nbsp;&nbsp;</span>
+                <span><button class="cursor-pointer border-2 border-[#767676] [border-style:outset] bg-[#efefef] px-[6px] py-[2px] text-[13.333px] leading-[normal] text-black">join</button></span>
+            </div>
+        </nav>
+        <nav class="mx-auto flex max-w-[1100px] items-center justify-between px-[10px] py-[15px]">
+            <div><span>📍</span>Islamabad, Pakistan</div>
+            <ul class="m-0 flex list-none gap-5 p-0">
+                <li><a class="font-medium text-[#333] no-underline hover:text-[#1a73e8]">English&#9662</a></li>
+                <li><a href="about.html" class="font-medium text-[#333] no-underline hover:text-[#1a73e8]">𝕏     🐦      &#9990;</a></li>
+            </ul>
+        </nav>
+        <hr class="m-0">
+        <nav class="mx-auto flex max-w-[1100px] items-center justify-between px-[10px] py-[15px]">
+            <div class="flex h-8 w-5 flex-[0_0_30px] place-items-center rounded-[5px] bg-[#1a73e8] text-2xl"><span>📚</span><b>QCS86</b></div>
+            <ul class="m-0 flex list-none items-center gap-5 p-0">
+                <li><a href="index.html" class="font-medium text-[#1a73e8] no-underline">Home</a></li>
+                <li><a href="about.html" class="font-medium text-[#333] no-underline hover:text-[#1a73e8]">About</a></li>
+                <li><a href="courses.html" class="font-medium text-[#333] no-underline hover:text-[#1a73e8]">Courses</a></li>
+                <li><a href="blog.html" class="font-medium text-[#333] no-underline hover:text-[#1a73e8]">Blogs</a></li>
+                <li><a href="contact.html" class="font-medium text-[#333] no-underline hover:text-[#1a73e8]">Contact</a></li>
+                <search-bar>
+                    <input type="text" placeholder="Search..." class="border-2 border-[#767676] [border-style:inset] bg-white px-[2px] py-[1px] text-[13.333px] leading-[normal] text-black">
+                    <button class="cursor-pointer border-2 border-[#767676] [border-style:outset] bg-[#efefef] px-[6px] py-[2px] text-[13.333px] leading-[normal] text-black">Search</button>
+                </search-bar>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="mx-auto my-10 max-w-[2200px] px-5">
+        <p>Home &gt; Blogs</p>
+        <h1 class="text-[2em] font-bold">Latest Articles &amp; News</h1>
+        <div class="mt-5 grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-px">
+            <div class="rounded-lg bg-[linear-gradient(135deg,#00c6ff,#345dff,#8a00ff)] p-[25px] text-white shadow-[0_2px_5px_rgba(0,0,0,0.08)]">
+                <h3 class="mb-[10px] text-[1.17em] font-bold text-white">Roadmap to Full Stack Web Development</h3>
+                <img src="web.png" class="inline h-auto w-full align-baseline rounded-lg" alt="Web Development">
+                <h3 class="mb-[10px] text-[1.17em] font-bold text-white">Web Development</h3>
+                <p> React.js &amp; Claude AI Masterclass: Build Modern Web Applications.</p>
+                <br>
+                <a href="https://www.qcs86.com/blogs" class="inline-block cursor-pointer rounded-[10px] border-0 bg-[#1a73e8] px-6 py-[10px] text-white no-underline">website</a>
+                <a href="blogdetail.html" class="inline-block cursor-pointer rounded-[10px] border-0 bg-[#1a73e8] px-6 py-[10px] text-white no-underline">View Details</a>
+            </div>
+            <div class="bg-white p-[25px]"></div>
+            <div class="rounded-lg bg-[linear-gradient(135deg,#00c6ff,#345dff,#8a00ff)] p-[25px] text-white shadow-[0_2px_5px_rgba(0,0,0,0.08)]">
+                <h3 class="mb-[10px] text-[1.17em] font-bold text-white">Getting Started with Cloud &amp; Containers</h3>
+                <img src="forensic.png" class="inline h-auto w-full align-baseline rounded-lg" alt="Cyber Security">
+                <h3 class="mb-[10px] text-[1.17em] font-bold text-white">Cyber Security</h3>
+                <p> Digital Forensics (Basic to Advanced)</p>
+                <br>
+                <a href="blogdetail.html" class="inline-block cursor-pointer rounded-[10px] border-0 bg-[#1a73e8] px-6 py-[10px] text-white no-underline">View Details</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="mt-[60px] bg-[#1f2937] px-5 py-[25px] text-center text-white">
+        <div class="m-0 w-full overflow-auto">
+            <div class="float-left w-1/4">
+                <h1 class="text-[42px] font-bold">QCS86</h1>
+                <p class="text-center">𝕏     🐦      &#9990;</p>
+                <br>
+                <a href="contact.html" class="inline-block cursor-pointer rounded-[10px] border-0 bg-[#1a73e8] px-6 py-[10px] text-white no-underline">Contact With Us</a>
+            </div>
+
+            <div class="float-left w-1/4">
+                <ul class="m-0 list-none p-0">
+                    <li class="p-[10px] text-left"><b>Top Categories</b></li>
+                    <li class="p-[10px] text-left">Web Development</li>
+                    <li class="p-[10px] text-left">App Development</li>
+                    <li class="p-[10px] text-left">Cyber Security</li>
+                </ul>
+            </div>
+
+            <div class="float-left w-1/4">
+                <ul class="m-0 list-none p-0">
+                    <li class="p-[10px] text-left"><b>Useful links</b></li>
+                    <li class="p-[10px] text-left">Courses</li>
+                    <li class="p-[10px] text-left">About QCS86</li>
+                    <li class="p-[10px] text-left">Blog</li>
+                </ul>
+            </div>
+
+            <div class="float-left w-1/4">
+                <ul class="m-0 list-none p-0">
+                    <li class="p-[10px] text-left"><b>Contact</b></li>
+                    <li class="p-[10px] text-left">Email: info@qcs86.com</li>
+                </ul>
+            </div>
+        </div>
+        <hr class="m-0">
+        <p class="mb-[10px] p-[10px] text-center text-[#3d5ba7]"> 2026 QCS86. All Rights Reserved. | Islamabad, Pakistan</p>
+    </footer>
+</body>
+</html>

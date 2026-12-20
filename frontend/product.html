@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course details - QCS86</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-slate-50 font-sans text-slate-900">
+    <header class="border-b border-slate-200 bg-white">
+        <nav class="mx-auto flex max-w-6xl items-center justify-between gap-5 px-5 py-5">
+            <a href="index.html" class="text-xl font-bold tracking-wide text-blue-800 no-underline">QCS86</a>
+            <div class="flex flex-wrap items-center gap-5 text-sm font-medium">
+                <a href="index.html" class="text-slate-600 no-underline hover:text-blue-700">Home</a>
+                <a href="courses.html" class="text-blue-700 no-underline">Courses</a>
+                <a href="about.html" class="text-slate-600 no-underline hover:text-blue-700">About</a>
+                <a href="contact.html" class="text-slate-600 no-underline hover:text-blue-700">Contact</a>
+                <a href="login.html" class="rounded-lg bg-blue-700 px-4 py-2 text-white no-underline hover:bg-blue-800">Login</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-5 py-8 sm:py-12">
+        <nav aria-label="Breadcrumb" class="mb-6 text-sm text-slate-500">
+            <a href="index.html" class="text-blue-700 no-underline hover:underline">Home</a>
+            <span class="px-2">/</span>
+            <a href="courses.html" class="text-blue-700 no-underline hover:underline">Courses</a>
+            <span class="px-2">/</span>
+            <span id="breadcrumb-title" aria-current="page">Course details</span>
+        </nav>
+
+        <p id="product-message" role="status" aria-live="polite" class="rounded-xl border border-blue-100 bg-white p-5 text-slate-600 shadow-sm">
+            Loading course details...
+        </p>
+
+        <article id="product-content" class="hidden">
+            <section class="grid gap-8 rounded-3xl bg-white p-5 shadow-sm sm:p-8 lg:grid-cols-2 lg:gap-12">
+                <div>
+                    <div id="course-image-placeholder" class="grid min-h-72 place-items-center rounded-2xl bg-gradient-to-br from-blue-100 via-indigo-100 to-violet-100 text-6xl text-blue-700">
+                        &#128218;
+                    </div>
+                    <img id="course-image" alt="" class="hidden min-h-72 w-full rounded-2xl bg-slate-100 object-cover">
+                </div>
+
+                <div class="flex flex-col justify-center">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span id="course-category" class="rounded-full bg-blue-50 px-3 py-1 text-sm font-semibold text-blue-700"></span>
+                        <span id="course-status" class="rounded-full bg-emerald-50 px-3 py-1 text-sm font-semibold text-emerald-700"></span>
+                    </div>
+                    <h1 id="course-title" class="mt-5 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl"></h1>
+                    <p id="course-description" class="mt-5 whitespace-pre-line leading-7 text-slate-600"></p>
+
+                    <div class="mt-7 grid grid-cols-2 gap-3">
+                        <div class="rounded-xl bg-slate-50 p-4">
+                            <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Level</p>
+                            <p id="course-level" class="mt-1 font-semibold text-slate-900"></p>
+                        </div>
+                        <div class="rounded-xl bg-slate-50 p-4">
+                            <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Duration</p>
+                            <p id="course-duration" class="mt-1 font-semibold text-slate-900"></p>
+                        </div>
+                    </div>
+
+                    <div class="mt-7 flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 pt-6">
+                        <div>
+                            <p class="text-sm text-slate-500">Course price</p>
+                            <p id="course-price" class="text-3xl font-bold text-blue-800"></p>
+                        </div>
+                        <a href="courses.html" class="rounded-xl bg-gradient-to-r from-blue-700 to-violet-600 px-5 py-3 text-center font-semibold text-white no-underline hover:opacity-95">
+                            Browse all courses
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mt-8">
+                <h2 class="text-2xl font-bold text-slate-900">Your instructor</h2>
+                <article id="instructor-card" class="mt-4 grid overflow-hidden rounded-3xl bg-white shadow-sm md:grid-cols-[260px_1fr]">
+                    <div class="min-h-56 bg-gradient-to-br from-indigo-100 to-blue-100">
+                        <div id="instructor-image-placeholder" class="grid h-full min-h-56 place-items-center text-6xl text-blue-700">
+                            &#128105;&#8205;&#127979;
+                        </div>
+                        <img id="instructor-image" alt="" class="hidden h-full min-h-56 w-full object-cover">
+                    </div>
+                    <div class="p-6 sm:p-8">
+                        <h3 id="instructor-name" class="text-xl font-bold text-slate-900"></h3>
+                        <p id="instructor-specialty" class="mt-1 font-medium text-blue-700"></p>
+                        <p id="instructor-bio" class="mt-4 whitespace-pre-line leading-7 text-slate-600"></p>
+                        <a id="instructor-email" class="mt-5 inline-block font-semibold text-blue-700 no-underline hover:underline"></a>
+                    </div>
+                </article>
+                <p id="no-instructor" class="mt-4 hidden rounded-xl bg-white p-5 text-slate-600 shadow-sm">
+                    Instructor details are not available for this course yet.
+                </p>
+            </section>
+        </article>
+    </main>
+
+    <footer class="mt-12 bg-slate-900 px-5 py-8 text-center text-sm text-slate-300">
+        <p>QCS86 · Learn and grow your skills</p>
+        <a href="contact.html" class="mt-2 inline-block text-blue-300 no-underline hover:underline">Contact us</a>
+    </footer>
+
+    <script src="js/course-data.js"></script>
+    <script>
+        (() => {
+            const message = document.getElementById('product-message');
+            const content = document.getElementById('product-content');
+            const params = new URLSearchParams(window.location.search);
+            const courseId = params.get('id');
+
+            function showMessage(text, isError = false) {
+                message.textContent = text;
+                message.className = `rounded-xl border p-5 shadow-sm ${isError
+                    ? 'border-red-200 bg-red-50 text-red-800'
+                    : 'border-blue-100 bg-white text-slate-600'}`;
+            }
+
+            function showImage(image, placeholder, source, alt) {
+                if (!source) return;
+                image.src = CourseApi.asset(source);
+                image.alt = alt;
+                image.onload = () => {
+                    image.classList.remove('hidden');
+                    placeholder.classList.add('hidden');
+                };
+            }
+
+            async function loadProduct() {
+                if (!courseId) {
+                    showMessage('No course was selected. Browse all courses and choose one to see its details.', true);
+                    return;
+                }
+
+                const course = await CourseApi.request(`/courses/${encodeURIComponent(courseId)}`);
+                document.title = `${course.title} - QCS86`;
+                document.getElementById('breadcrumb-title').textContent = course.title;
+                document.getElementById('course-title').textContent = course.title;
+                document.getElementById('course-description').textContent = course.description;
+                document.getElementById('course-category').textContent = course.category;
+                document.getElementById('course-status').textContent = course.status;
+                document.getElementById('course-level').textContent = course.level || 'Beginner';
+                document.getElementById('course-duration').textContent = course.duration || 'To be announced';
+                const price = Number(course.price) || 0;
+                document.getElementById('course-price').textContent = price > 0 ? `$${price.toFixed(2)}` : 'Free';
+                showImage(
+                    document.getElementById('course-image'),
+                    document.getElementById('course-image-placeholder'),
+                    course.image,
+                    course.title
+                );
+
+                const instructorId = course.instructorId || course.instructor?.id;
+                if (instructorId) {
+                    const instructor = await CourseApi.request(`/instructors/${encodeURIComponent(instructorId)}`);
+                    document.getElementById('instructor-name').textContent = instructor.name;
+                    document.getElementById('instructor-specialty').textContent = instructor.specialty || 'Course instructor';
+                    document.getElementById('instructor-bio').textContent = instructor.bio || 'Instructor biography coming soon.';
+                    const email = document.getElementById('instructor-email');
+                    if (instructor.email) {
+                        email.href = `mailto:${instructor.email}`;
+                        email.textContent = instructor.email;
+                    } else {
+                        email.classList.add('hidden');
+                    }
+                    showImage(
+                        document.getElementById('instructor-image'),
+                        document.getElementById('instructor-image-placeholder'),
+                        instructor.image,
+                        instructor.name
+                    );
+                } else {
+                    document.getElementById('instructor-card').classList.add('hidden');
+                    document.getElementById('no-instructor').classList.remove('hidden');
+                }
+
+                message.classList.add('hidden');
+                content.classList.remove('hidden');
+            }
+
+            loadProduct().catch((error) => {
+                showMessage(`Unable to load course details: ${error.message}`, true);
+            });
+        })();
+    </script>
+</body>
+</html>

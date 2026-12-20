@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - QCS86</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    keyframes: {
+                        'announcement-scroll': {
+                            '0%': { transform: 'translateX(0)' },
+                            '100%': { transform: 'translateX(-100%)' },
+                        },
+                    },
+                    animation: {
+                        'announcement-scroll': 'announcement-scroll 15s linear infinite',
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+<body class="m-0 box-border bg-white font-['Poppins',sans-serif] leading-[1.6] text-[#333]">
+    <header class="relative z-[100] bg-white shadow-[0_2px_8px_rgba(0,0,0,0.1)]">
+        <nav class="m-0 flex max-w-full items-center justify-between overflow-hidden whitespace-nowrap bg-[#2244b3] px-[10px] py-[15px]">
+            <div class="inline-block animate-announcement-scroll text-white hover:[animation-play-state:paused]">
+                <span>Join our WhatsApp community for the latest updates and class reminders! </span>
+                <span aria-hidden="true">Join our WhatsApp community for the latest updates and class reminders! &nbsp;&nbsp;&nbsp;&nbsp;</span>
+                <span><button class="cursor-pointer border-2 border-[#767676] [border-style:outset] bg-[#efefef] px-[6px] py-[2px] text-[13.333px] leading-[normal] text-black">join</button></span>
+            </div>
+        </nav>
+        <nav class="mx-auto flex max-w-[1100px] items-center justify-between px-[10px] py-[15px]">
+            <div><span>📍</span>Islamabad, Pakistan</div>
+            <ul class="m-0 flex list-none gap-5 p-0">
+                <li><a class="font-medium text-[#333] no-underline hover:text-[#1a73e8]">English&#9662</a></li>
+                <li><a href="about.html" class="font-medium text-[#333] no-underline hover:text-[#1a73e8]">𝕏     🐦      &#9990;</a></li>
+            </ul>
+        </nav>
+        <hr class="m-0">
+        <nav class="mx-auto flex max-w-[1100px] items-center justify-between px-[10px] py-[15px]">
+            <div class="flex h-8 w-5 flex-[0_0_30px] place-items-center rounded-[5px] bg-[#1a73e8] text-2xl"><span>📚</span><b>QCS86</b></div>
+            <ul class="m-0 flex list-none items-center gap-5 p-0">
+                <li><a href="index.html" class="font-medium text-[#1a73e8] no-underline">Home</a></li>
+                <li><a href="about.html" class="font-medium text-[#333] no-underline hover:text-[#1a73e8]">About</a></li>
+                <li><a href="courses.html" class="font-medium text-[#333] no-underline hover:text-[#1a73e8]">Courses</a></li>
+                <li><a href="blog.html" class="font-medium text-[#333] no-underline hover:text-[#1a73e8]">Blogs</a></li>
+                <li><a href="contact.html" class="font-medium text-[#333] no-underline hover:text-[#1a73e8]">Contact</a></li>
+                <search-bar>
+                    <input type="text" placeholder="Search..." class="border-2 border-[#767676] [border-style:inset] bg-white px-[2px] py-[1px] text-[13.333px] leading-[normal] text-black">
+                    <button class="cursor-pointer border-2 border-[#767676] [border-style:outset] bg-[#efefef] px-[6px] py-[2px] text-[13.333px] leading-[normal] text-black">Search</button>
+                </search-bar>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="mx-auto my-10 max-w-[2200px] px-5">
+        <p>Home &gt; Courses</p>
+        <h1 class="text-[2em] font-bold">All Courses</h1>
+        <div class="mt-5 grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-5">
+            <aside class="rounded-lg bg-[linear-gradient(135deg,#00c6ff,#345dff,#8a00ff)] p-[25px] text-white shadow-[0_2px_5px_rgba(0,0,0,0.08)]">
+                <label for="course-search" class="font-bold">Search courses</label>
+                <input id="course-search" type="search" placeholder="Course or category..." class="mt-2 w-full rounded p-2 text-black">
+                <label for="category-filter" class="mt-4 block font-bold">Category</label>
+                <select id="category-filter" class="mt-2 w-full rounded p-2 text-black"><option value="">All categories</option></select>
+                <label for="status-filter" class="mt-4 block font-bold">Status</label>
+                <select id="status-filter" class="mt-2 w-full rounded p-2 text-black">
+                    <option value="">All statuses</option>
+                    <option>Ongoing</option><option>Upcoming</option><option>Completed</option>
+                </select>
+                <p id="course-summary" class="mt-5" aria-live="polite">Loading courses...</p>
+                <ul id="category-counts" class="mt-3 list-none p-0"></ul>
+            </aside>
+            <div id="course-list" class="grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-5" aria-live="polite">
+                <p>Loading courses...</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="mt-[60px] bg-[#1f2937] px-5 py-[25px] text-center text-white">
+        <div class="m-0 w-full overflow-auto">
+            <div class="float-left w-1/4">
+                <h1 class="text-[42px] font-bold">QCS86</h1>
+                <p class="text-center">𝕏     🐦      &#9990;</p>
+                <br>
+                <a href="contact.html" class="inline-block cursor-pointer rounded-[10px] border-0 bg-[#1a73e8] px-6 py-[10px] text-white no-underline">Contact With Us</a>
+            </div>
+
+            <div class="float-left w-1/4">
+                <ul class="m-0 list-none p-0">
+                    <li class="p-[10px] text-left"><b>Top Categories</b></li>
+                    <li class="p-[10px] text-left">Web Development</li>
+                    <li class="p-[10px] text-left">App Development</li>
+                    <li class="p-[10px] text-left">Cyber Security</li>
+                </ul>
+            </div>
+
+            <div class="float-left w-1/4">
+                <ul class="m-0 list-none p-0">
+                    <li class="p-[10px] text-left"><b>Useful links</b></li>
+                    <li class="p-[10px] text-left">Courses</li>
+                    <li class="p-[10px] text-left">About QCS86</li>
+                    <li class="p-[10px] text-left">Blog</li>
+                </ul>
+            </div>
+
+            <div class="float-left w-1/4">
+                <ul class="m-0 list-none p-0">
+                    <li class="p-[10px] text-left"><b>Contact</b></li>
+                    <li class="p-[10px] text-left">Email: info@qcs86.com</li>
+                </ul>
+            </div>
+        </div>
+        <hr class="m-0">
+        <p class="mb-[10px] p-[10px] text-center text-[#3d5ba7]"> 2026 QCS86. All Rights Reserved. | Islamabad, Pakistan</p>
+    </footer>
+    <script src="js/course-data.js"></script>
+    <script>
+        (async () => {
+            const list = document.getElementById('course-list');
+            const categoryFilter = document.getElementById('category-filter');
+            const statusFilter = document.getElementById('status-filter');
+            const search = document.getElementById('course-search');
+            const categoryCounts = document.getElementById('category-counts');
+            const summary = document.getElementById('course-summary');
+            let courses = [];
+            const requestedCategory = new URLSearchParams(location.search).get('category') || '';
+
+            function render() {
+                const term = search.value.trim().toLowerCase();
+                const category = categoryFilter.value;
+                const status = statusFilter.value;
+                const matching = courses.filter((course) =>
+                    (!category || course.category === category) &&
+                    (!status || course.status === status) &&
+                    (!term || `${course.title} ${course.description} ${course.category} ${course.instructor?.name || ''}`.toLowerCase().includes(term))
+                );
+                summary.textContent = `${matching.length} of ${courses.length} courses · ${courses.filter((course) => course.status === 'Ongoing').length} ongoing · ${courses.filter((course) => course.status === 'Upcoming').length} upcoming · ${courses.filter((course) => course.status === 'Completed').length} completed`;
+                list.replaceChildren();
+                if (!matching.length) {
+                    list.textContent = 'No courses match these filters.';
+                    return;
+                }
+                matching.forEach((course) => {
+                    const card = document.createElement('article');
+                    card.className = 'rounded-lg bg-[linear-gradient(135deg,#00c6ff,#345dff,#8a00ff)] p-[25px] text-white shadow-[0_2px_5px_rgba(0,0,0,0.08)]';
+                    const image = course.image ? `<img src="${CourseApi.escape(CourseApi.asset(course.image))}" class="mb-4 h-48 w-full rounded-lg object-cover" alt="${CourseApi.escape(course.title)}">` : '';
+                    card.innerHTML = `${image}<p class="text-sm">${CourseApi.escape(course.category)} · ${CourseApi.escape(course.status)}</p><h2 class="mt-2 text-xl font-bold">${CourseApi.escape(course.title)}</h2><p class="mt-2">${CourseApi.escape(course.description)}</p><p class="mt-3 text-sm">Instructor: ${CourseApi.escape(course.instructor?.name || 'To be announced')}</p><p class="text-sm">${CourseApi.escape(course.level)} · ${CourseApi.escape(course.duration || 'Duration TBA')} · ${Number(course.price) ? `$${Number(course.price).toFixed(2)}` : 'Free'}</p><a href="product.html?id=${encodeURIComponent(course.id)}" class="mt-4 inline-block rounded-lg bg-white px-4 py-2 font-semibold text-blue-700 no-underline hover:bg-blue-50">View course details</a>`;
+                    list.append(card);
+                });
+            }
+
+            try {
+                courses = await CourseApi.request('/courses');
+                [...new Set(courses.map((course) => course.category))].sort().forEach((category) => {
+                    const option = document.createElement('option');
+                    option.value = category;
+                    option.textContent = category;
+                    categoryFilter.append(option);
+                });
+                if (requestedCategory && [...categoryFilter.options].some((option) => option.value === requestedCategory)) {
+                    categoryFilter.value = requestedCategory;
+                }
+                const counts = courses.reduce((result, course) => {
+                    result[course.category] = (result[course.category] || 0) + 1;
+                    return result;
+                }, {});
+                categoryCounts.replaceChildren();
+                Object.entries(counts).forEach(([name, count]) => {
+                    const item = document.createElement('li');
+                    item.textContent = `${name}: ${count}`;
+                    categoryCounts.append(item);
+                });
+                render();
+                search.addEventListener('input', render);
+                categoryFilter.addEventListener('change', render);
+                statusFilter.addEventListener('change', render);
+            } catch (error) {
+                summary.textContent = `Unable to load courses: ${error.message}`;
+                list.textContent = 'Please try again when the course API is available.';
+            }
+        })();
+    </script>
+</body>
+</html>
